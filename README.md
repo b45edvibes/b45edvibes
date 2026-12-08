@@ -1,16 +1,13 @@
-## Hi there 👋
+# hey, i'm b45edvibes 👋
 
-<!--
-**b45edvibes/b45edvibes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Indonesia.
 
-Here are some ideas to get you started:
+- learning Node.js the slow way
+- usually building small tools nobody asked for
+- rewrites it once, then leaves it alone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=b45edvibes&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dark" alt="b45edvibes GitHub stats" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=b45edvibes&hide_border=true&theme=react-dark" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Express-fb923c?style=for-the-badge&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Node.js-fb923c?style=for-the-badge&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/React-fb923c?style=for-the-badge&logoColor=white" alt="React" />
